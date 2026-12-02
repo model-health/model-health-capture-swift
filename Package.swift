@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ModelHealthCapture",
-            url: "https://github.com/model-health/model-health-capture-swift/releases/download/v0.1.0/ModelHealthCapture.xcframework.zip",
-            checksum: "d3ee8e8ba6863d82c6cc53f7fce94c93f40bef57bfb645ad9b4d9d8db44c20a9"
+            url: "https://github.com/model-health/model-health-capture-swift/releases/download/v0.1.1/ModelHealthCapture.xcframework.zip",
+            checksum: "b08410086beb1f9389d5f779aa645a5695bf7e311df0ab4c213da9e1b525878b"
         )
     ]
 )

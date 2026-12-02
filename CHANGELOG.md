@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+### Fixed
+
+- Packaging fixes so the framework builds reliably in Xcode projects.
+
 ## 0.1.0
 
 ### Added

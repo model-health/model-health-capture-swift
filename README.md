@@ -25,7 +25,7 @@ Or add it to your `Package.swift`:
 ```swift
 dependencies: [
     .package(url: "https://github.com/model-health/model-health-capture-swift",
-             .upToNextMinor(from: "0.1.0"))
+             .upToNextMinor(from: "0.1.1"))
 ]
 ```
 
